@@ -1,16 +1,6 @@
 <?php
 declare(strict_types=1);
 
-/**
- * ITCS333 A4 starter — contact form.
- * Requirements (see README rubric):
- *   - GET: render the form
- *   - POST: validate name (required, 2-60 chars), email (valid), message (required, 10-1000 chars)
- *   - invalid POST: re-render with inline errors + repopulated fields (200)
- *   - valid POST: redirect (302/303) to a success page (PRG)
- *   - escape all output with htmlspecialchars
- */
-
 require_once __DIR__ . '/../src/validate.php';
 
 $name = '';
