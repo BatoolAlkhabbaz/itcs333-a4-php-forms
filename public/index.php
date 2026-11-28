@@ -25,9 +25,9 @@ $errors = [
 
 $hasError = false; 
 
-if ($_SERVER['REQUEST_METHOD'] === 'Post') {
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $name = isset($_POST['name']) ? (string)$_POST['name'] : '';
-  $email = isset($POST['email']) ? (string)$_POST['email'] : '';
+  $email = isset($_POST['email']) ? (string)$_POST['email'] : '';
   $message = isset($_POST['message']) ? (string)$_POST['message'] : '';
 
   if (!validate_required($name)) {
@@ -94,6 +94,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'Post') {
 
     <button type="submit">Send</button>
   </form>
-  
+
 </body>
 </html>

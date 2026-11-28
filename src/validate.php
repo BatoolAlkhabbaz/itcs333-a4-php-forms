@@ -19,7 +19,7 @@ function validate_email(string $v): bool
 function validate_length(string $v, int $min, int $max): bool
 {
      
-    return  mb_strlen($v) >= min && mb_strlen($v) <=max;
+    return  mb_strlen($v) >= $min && mb_strlen($v) <= $max;
 }
 
 
